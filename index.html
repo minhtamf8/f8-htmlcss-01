@@ -6,21 +6,43 @@
         <title>F8 Project 01</title>
         <link rel="stylesheet" href="./assets/css/reset.css" />
         <link rel="stylesheet" href="./assets/fonts/stylesheet.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lato:wght@700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet"
+        />
         <link rel="stylesheet" href="./assets/css/styles.css" />
     </head>
     <body>
         <main>
+            <!-- header -->
             <header class="header">
                 <div class="content">
                     <nav class="navbar">
+                        <!-- logo -->
                         <img src="./assets/img/logo.svg" alt="Besnik." />
+
+                        <!-- navigation -->
                         <ul>
-                            <li><a href="#!">Home</a></li>
-                            <li><a href="#!">Features</a></li>
-                            <li><a href="#!">Services</a></li>
-                            <li><a href="#!">Resources</a></li>
-                            <li><a href="#!">Contact</a></li>
+                            <li>
+                                <a href="#!">Home</a>
+                            </li>
+                            <li>
+                                <a href="#!">Features</a>
+                            </li>
+                            <li>
+                                <a href="#!">Services</a>
+                            </li>
+                            <li>
+                                <a href="#!">Resources</a>
+                            </li>
+                            <li>
+                                <a href="#!">Contact</a>
+                            </li>
                         </ul>
+
+                        <!-- action -->
                         <div class="actions">
                             <a href="#!" class="action-link">sign in</a>
                             <a href="#!" class="btn action-btn">sign up</a>
@@ -42,17 +64,20 @@
                         </div>
 
                         <img
-                            src="./assets/img/house illustration.svg"
+                            src="./assets/img/hero-img.svg"
                             alt="Discover a place you'll love to live."
                             class="hero-img"
                         />
                     </div>
                 </div>
             </header>
+
+            <!--  CLIENT  -->
             <div class="client">
                 <div class="content">
                     <div class="row">
                         <img src="./assets/img/logo.svg" alt="Besnik." />
+
                         <div class="stars">
                             <img src="./assets/img/star.svg" alt="star" />
                             <img src="./assets/img/star.svg" alt="star" />
@@ -80,6 +105,7 @@
                 </div>
             </div>
 
+            <!--  guides  -->
             <div class="guides">
                 <div class="content">
                     <h2 class="sub-title">How its works?</h2>
@@ -147,6 +173,7 @@
                 </div>
             </div>
 
+            <!--  featured -->
             <div class="featured">
                 <div class="content">
                     <header>
@@ -177,9 +204,14 @@
                             </a>
                             <div class="body">
                                 <h3 class="title">
-                                    <a href="#!">Nikko Apartments</a>
+                                    <a href="#!" class="line-clamp"
+                                        >Nikko Apartments</a
+                                    >
                                 </h3>
-                                <p class="desc">
+                                <p
+                                    class="desc line-clamp"
+                                    style="--line-clamp: 3"
+                                >
                                     8502 Preston Rd. Inglewood, Maine 98280
                                 </p>
                                 <div class="info">
@@ -294,7 +326,7 @@
                     </div>
                 </div>
             </div>
-
+            <!--  stats  -->
             <div class="stats">
                 <div class="content">
                     <div class="row">
@@ -304,16 +336,16 @@
                                 src="./assets/img/stats.svg"
                                 alt="You’ve found a neighborhood you love."
                             />
-
+                            <!--  stats-trend  -->
                             <div class="stats-trend">
-                                <row>
+                                <div class="row">
                                     <strong class="value">40,000+</strong>
                                     <img
                                         src="./assets/img/arrow-trend-up.svg"
                                         alt="arrow-trend-up"
                                         class="icon"
                                     />
-                                </row>
+                                </div>
                                 <p class="desc">
                                     By avarage for 2 bedroom apments in San
                                     Francisco, CA
@@ -349,29 +381,32 @@
                                             alt=""
                                             class="avatar"
                                         />
-                                        <img
-                                            src="./assets/img/uifaces-cartoon-image (5).jpg"
-                                            alt=""
+                                        <div
                                             class="avatar"
-                                        />
+                                            style="--bg-color: #000339"
+                                        >
+                                            R
+                                        </div>
                                     </div>
 
                                     <div class="avatar-group">
-                                        <img
-                                            src="./assets/img/uifaces-cartoon-image (8).jpg"
-                                            alt=""
+                                        <div
                                             class="avatar"
-                                        />
+                                            style="--bg-color: #24d6d9"
+                                        >
+                                            FJ
+                                        </div>
                                         <img
                                             src="./assets/img/uifaces-cartoon-image (9).jpg"
                                             alt=""
                                             class="avatar"
                                         />
-                                        <img
-                                            src="./assets/img/uifaces-cartoon-image (10).jpg"
-                                            alt=""
+                                        <div
                                             class="avatar"
-                                        />
+                                            style="--bg-color: #f8c128"
+                                        >
+                                            S
+                                        </div>
                                     </div>
                                     <div class="avatar-group">
                                         <img
@@ -389,11 +424,12 @@
                                             alt=""
                                             class="avatar"
                                         />
-                                        <img
-                                            src="./assets/img/uifaces-cartoon-image (14).jpg"
-                                            alt=""
+                                        <div
                                             class="avatar"
-                                        />
+                                            style="--bg-color: #f97f6b"
+                                        >
+                                            JJ
+                                        </div>
                                     </div>
                                     <div class="avatar-group">
                                         <img
@@ -401,11 +437,12 @@
                                             alt=""
                                             class="avatar"
                                         />
-                                        <img
-                                            src="./assets/img/uifaces-cartoon-image (16).jpg"
-                                            alt=""
+                                        <div
                                             class="avatar"
-                                        />
+                                            style="--bg-color: #73a242"
+                                        >
+                                            QV
+                                        </div>
                                     </div>
                                     <div class="avatar-group">
                                         <img
@@ -425,11 +462,12 @@
                                             alt=""
                                             class="avatar"
                                         />
-                                        <img
-                                            src="./assets/img/uifaces-cartoon-image (20).jpg"
-                                            alt=""
+                                        <div
                                             class="avatar"
-                                        />
+                                            style="--bg-color: #1f3880"
+                                        >
+                                            IU
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -463,7 +501,7 @@
                     </div>
                 </div>
             </div>
-
+            <!--  subcription  -->
             <div class="subcription">
                 <div class="content">
                     <div class="body">
@@ -484,10 +522,11 @@
                     </div>
                 </div>
             </div>
-
+            <!--  footer  -->
             <footer class="footer">
                 <div class="content">
                     <div class="row row-top">
+                        <!-- Product-colum -->
                         <div class="colum">
                             <h3 class="heading">Product</h3>
                             <ul class="list">
@@ -505,6 +544,7 @@
                                 </li>
                             </ul>
                         </div>
+                        <!-- Resources-colum -->
                         <div class="colum">
                             <h3 class="heading">Resources</h3>
                             <ul class="list">
@@ -522,6 +562,7 @@
                                 </li>
                             </ul>
                         </div>
+                        <!-- Company-colum -->
                         <div class="colum">
                             <h3 class="heading">Company</h3>
                             <ul class="list">
@@ -529,7 +570,6 @@
                                     <a href="#!">Patnerships</a>
                                 </li>
                                 <li class="item">
-                                </li>
                                     <a href="#!">Terms of use</a>
                                 </li>
                                 <li class="item">
@@ -540,26 +580,45 @@
                                 </li>
                             </ul>
                         </div>
+                        <!-- Get in touch-colum -->
                         <div class="colum">
                             <h3 class="heading">Get in touch</h3>
-                            <p class="desc">You’ll find your next home, in any style you prefer.</p>
+                            <p class="desc">
+                                You’ll find your next home, in any style you
+                                prefer.
+                            </p>
                             <div class="social">
                                 <a href="#!" class="social-link">
-                                    <img src="./assets/img/Facebook icon.svg" alt="Facebook icon">
+                                    <img
+                                        src="./assets/img/Facebook icon.svg"
+                                        alt="Facebook icon"
+                                    />
                                 </a>
                                 <a href="#!" class="social-link">
-                                    <img src="./assets/img/twitter icon.svg" alt="twitter icon">
+                                    <img
+                                        src="./assets/img/twitter icon.svg"
+                                        alt="twitter icon"
+                                    />
                                 </a>
                                 <a href="#!" class="social-link">
-                                    <img src="./assets/img/lindedin icon.svg" alt="lindedin icon">
+                                    <img
+                                        src="./assets/img/lindedin icon.svg"
+                                        alt="lindedin icon"
+                                    />
                                 </a>
                             </div>
                         </div>
                     </div>
 
                     <div class="row row-bottom">
-                        <img src="./assets/img/logo.svg" alt="besnik." class="logo">
-                        <p class="copyright">Copyright 2020.com, All rights reserve.</p>
+                        <img
+                            src="./assets/img/logo.svg"
+                            alt="besnik."
+                            class="logo"
+                        />
+                        <p class="copyright">
+                            Copyright 2020.com, All rights reserve.
+                        </p>
                     </div>
                 </div>
             </footer>

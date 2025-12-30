@@ -14,6 +14,8 @@ body {
     font-size: 1.6rem;
     font-family: "Poppins", sans-serif;
 }
+
+/*  common  */
 a {
     text-decoration: none;
 }
@@ -48,6 +50,8 @@ a {
     overflow: hidden;
 }
 
+/*   header   */
+
 .header {
     position: relative;
     background: #e6f0ff;
@@ -57,7 +61,7 @@ a {
 .navbar {
     display: flex;
     align-items: center;
-    padding: 38px;
+    padding-top: 38px;
 }
 
 .navbar ul {
@@ -134,6 +138,7 @@ a {
     bottom: 0;
 }
 
+/*   client    */
 .client {
     margin-top: 79px;
     padding: 43px 0 64px;
@@ -157,10 +162,12 @@ a {
 
 .client .images {
     display: flex;
+    align-items: center;
     justify-content: space-between;
     margin-top: 96px;
 }
 
+/*  guides  */
 .guides {
     margin-top: 40px;
     padding: 93px 0 79px;
@@ -188,7 +195,7 @@ a {
 }
 .guides .desc {
     width: 459px;
-    min-width: 100%;
+    max-width: 100%;
     margin: 20px auto 0;
     font-weight: 400;
     font-size: 1.6rem;
@@ -214,7 +221,6 @@ a {
     font-weight: 500;
     font-size: 2rem;
     line-height: 1.1;
-    text-align: center;
     color: #3b3c45;
 }
 
@@ -238,7 +244,7 @@ a {
 .guide-cta .btn {
     min-width: 170px;
 }
-
+/*  featured  */
 .featured {
     margin-top: 41px;
     padding: 110px 0;
@@ -304,7 +310,7 @@ a {
 .featured .item .title a {
     font-weight: 600;
     font-size: 2rem;
-    line-height: 1;
+    line-height: 1.5;
     color: #000339;
 }
 
@@ -338,6 +344,7 @@ a {
     color: #4d4d52;
 }
 
+/*  stats  */
 .stats {
     margin-top: 75px;
     padding: 50px 0;
@@ -386,6 +393,7 @@ a {
 }
 
 .stats-trend .desc {
+    margin-top: 8px;
     font-weight: 400;
     font-size: 1.2rem;
     line-height: 1.5;
@@ -415,6 +423,13 @@ a {
     margin-left: -3;
     object-fit: cover;
     border-radius: 50%;
+    background: var(--bg-color);
+    font-weight: 450;
+    font-size: 0.7rem;
+    line-height: 16px;
+    text-align: center;
+    letter-spacing: -0.02em;
+    color: #ffffff;
 }
 
 .stats .avatar:first-child {
@@ -469,7 +484,6 @@ a {
 .stats .qty {
     font-weight: 600;
     font-size: 6.4rem;
-    line-height: 1;
     color: #000000;
 }
 
@@ -480,6 +494,7 @@ a {
     color: #7b8087;
 }
 
+/*  subcription  */
 .subcription {
     margin-top: 90px;
 }
@@ -527,6 +542,7 @@ a {
     right: 221px;
 }
 
+/*  footer  */
 .footer {
     margin-top: 55px;
     padding: 50px 0 58px;
@@ -540,7 +556,8 @@ a {
     gap: 185px;
 }
 
-.footerb .heading {
+.footer .heading {
+    font-family: "Lato", sans-serif;
     font-weight: 700;
     font-size: 2rem;
     color: #1c1c1d;
